@@ -3,7 +3,7 @@
 Projeto desenvolvido para prática de Arquitetura em Camadas e conexão com Banco de Dados (MySQL) utilizando Java Puro (sem frameworks).
 
 ## 🚀 Tecnologias Utilizadas
-* **Java 17** (ou sua versão)
+* **Java 21** (ou sua versão)
 * **JDBC** (Java Database Connectivity)
 * **MySQL** (Banco de Dados)
 * **Padrão DAO** (Data Access Object)
@@ -34,3 +34,6 @@ O sistema segue a divisão de responsabilidades:
      nome VARCHAR(100),
      preco DOUBLE
    );
+   
+4. Configure seu usuário e senha no arquivo `ConnectionFactory.java`.
+5. Execute a classe `Cadastro.java` para iniciar o programa.
