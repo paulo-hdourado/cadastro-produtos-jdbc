@@ -3,7 +3,7 @@
 Projeto desenvolvido para prática de Arquitetura em Camadas e conexão com Banco de Dados (MySQL) utilizando Java Puro (sem frameworks).
 
 ## 🚀 Tecnologias Utilizadas
-* **Java 21** (ou sua versão)
+* **Java 21** 
 * **JDBC** (Java Database Connectivity)
 * **MySQL** (Banco de Dados)
 * **Padrão DAO** (Data Access Object)
